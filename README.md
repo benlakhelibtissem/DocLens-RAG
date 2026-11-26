@@ -125,19 +125,15 @@ Follow the configuration cells inside the notebook before running the RAG pipeli
 
 > Never commit API keys, tokens, passwords, or other secrets to the repository.
 
----
+--
 
-## 📓 Kaggle Notebook
+## 🚀 Run on Kaggle
 
-The complete runnable version is also available on Kaggle.
+<a href="https://www.kaggle.com/code/ibtissembenlakhal/doclens-ai3d-paper-rag">
+  <img src="https://img.shields.io/badge/Run%20on-Kaggle-20BEFF?logo=kaggle&logoColor=white&style=for-the-badge" alt="Run on Kaggle" width="190">
+</a>
 
-<!-- Replace YOUR_KAGGLE_LINK with your actual Kaggle notebook URL -->
 
-[![Open in Kaggle](https://www.kaggle.com/static/images/open-in-kaggle.svg)]([YOUR_KAGGLE_LINK](https://www.kaggle.com/code/ibtissembenlakhal/doclens-ai3d-paper-rag))
-
-If the Kaggle badge does not render correctly, you can use this alternative:
-
-[![Kaggle](https://img.shields.io/badge/Run%20on-Kaggle-20BEFF?logo=kaggle&logoColor=white)]([YOUR_KAGGLE_LINK](https://www.kaggle.com/code/ibtissembenlakhal/doclens-ai3d-paper-rag))
 
 ---
 
