@@ -10,6 +10,7 @@
   <img src="https://img.shields.io/badge/Run%20on-Kaggle-20BEFF?logo=kaggle&logoColor=white&style=for-the-badge" alt="Run on Kaggle" width="190">
 </a>
 
+> **Note:** Kaggle requires account verification (including phone verification) to access GPU accelerators such as the **Tesla T4**. If the GPU option is unavailable, please verify your Kaggle account before running the notebook.
 ---
 
 ## 📌 Overview
