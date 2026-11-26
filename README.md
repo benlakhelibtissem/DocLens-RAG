@@ -4,6 +4,13 @@
 
 ---
 
+## 🚀 Run on Kaggle
+
+<a href="https://www.kaggle.com/code/ibtissembenlakhal/doclens-ai3d-paper-rag">
+  <img src="https://img.shields.io/badge/Run%20on-Kaggle-20BEFF?logo=kaggle&logoColor=white&style=for-the-badge" alt="Run on Kaggle" width="190">
+</a>
+---
+
 ## 📌 Overview
 
 **DocLens** is an evidence-first RAG system designed to make research papers easier to explore, understand, and query.
@@ -125,13 +132,6 @@ Follow the configuration cells inside the notebook before running the RAG pipeli
 
 > Never commit API keys, tokens, passwords, or other secrets to the repository.
 
---
-
-## 🚀 Run on Kaggle
-
-<a href="https://www.kaggle.com/code/ibtissembenlakhal/doclens-ai3d-paper-rag">
-  <img src="https://img.shields.io/badge/Run%20on-Kaggle-20BEFF?logo=kaggle&logoColor=white&style=for-the-badge" alt="Run on Kaggle" width="190">
-</a>
 
 
 
@@ -172,7 +172,7 @@ Rather than treating a language model as the sole source of information, DocLens
 
 ## 📜 License
 
-Add your chosen license here if applicable.
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
 
 ---
 
